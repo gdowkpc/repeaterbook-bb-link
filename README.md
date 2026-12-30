@@ -1,10 +1,14 @@
 # RepeaterBook Bluetooth Bridge
 
-Open-source adaptation of [Island Magic B.B. Link](https://github.com/islandmagic/bb-link) for Kenwood VFO control from RepeaterBook Connect on iOS.
+Open-source adaptation of [Island Magic B.B. Link](https://github.com/islandmagic/bb-link) for general-purpose BLE-to-Kenwood bridging, including packet/KISS applications and VFO control from RepeaterBook Connect on iOS.
 
 **Target board: Espressif ESP32-DevKitC-32E (ESP32-WROOM-32E, 4 MB flash).**
 
 Production planning and manufacturing are being handled by RepeaterBook.
+
+## Application compatibility
+
+The device must remain usable by third-party applications through the existing B.B. Link BLE/KISS interface. RepeaterBook Connect is one client, not a prerequisite for device operation. Preserve the public protocol and document both packet/KISS and raw CAT use. See [architecture and compatibility requirements](docs/architecture.md).
 
 ## D750 pairing test build
 
@@ -16,7 +20,7 @@ Keep automatic radio control OFF. Begin with read-only ID and frequency queries,
 
 - VFO control with RepeaterBook Connect and an original B.B. Link has been confirmed by the project owner on a TH-D74.
 - The DevKitC-specific experimental firmware compiles and its USB image layout has been checked.
-- **The DevKitC has not yet been flashed or tested.** Booting, pairing, VFO control and reconnect/power-cycle behavior still require hardware verification.
+- The owner previously confirmed DevKitC VFO operation. **The devkitc-r2 candidate has not been flashed or hardware-tested.** Its D750 pairing/reconnect behavior and D74/D75 regression checks remain pending.
 - TH-D75 and TM-D750 qualification remain separate future tests. This project does not establish regulatory approval for a finished product.
 
 ## Start here
