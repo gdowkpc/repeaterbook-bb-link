@@ -32,7 +32,7 @@ void setup()
 
   adapter = new Adapter();
 #if defined(BB_LINK_DEVKITC_32E)
-  Serial.println("RepeaterBook DevKitC-32E experimental build devkitc-r1; upstream 0.7.8; USB updates only");
+  Serial.println("RepeaterBook DevKitC-32E experimental build devkitc-r2; upstream 0.7.9 pairing; USB updates only");
 #endif
 
   Serial.println("\n ___   ___     _    _      _");

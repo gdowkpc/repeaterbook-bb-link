@@ -4,6 +4,14 @@ Open-source adaptation of [Island Magic B.B. Link](https://github.com/islandmagi
 
 **Target board: Espressif ESP32-DevKitC-32E (ESP32-WROOM-32E, 4 MB flash).**
 
+Production planning and manufacturing are being handled by RepeaterBook.
+
+## D750 pairing test build
+
+The devkitc-r2 candidate includes Island Magic v0.7.9 adapter-initiated authentication and encryption. It retains the D74/D75 wireless interface and requires hardware regression testing. Initial pairing, discovery visibility and automatic reconnect after leaving Pairing Mode are separate checks.
+
+Keep automatic radio control OFF. Begin with read-only ID and frequency queries, then test reconnect after app disconnect, leaving pairing mode, adapter power loss and radio power loss. Repeat on D74/D75. Preserve existing pairings and settings before any deliberate reset. Exclude PTT and packet transmission from these tests. Firmware changes do not address the separate app CAT-framing issue.
+
 ## Current status
 
 - VFO control with RepeaterBook Connect and an original B.B. Link has been confirmed by the project owner on a TH-D74.

@@ -1,4 +1,12 @@
-# RepeaterBook DevKitC-32E experimental firmware (devkitc-r1)
+# RepeaterBook DevKitC-32E experimental firmware
+
+## devkitc-r2 candidate
+
+Adds authenticated/encrypted SPP initiation from Island Magic v0.7.9 (0982f4337dfc94601f77aa81f47014d014a0fcca). Firmware version is 0.7.9 and the USB banner identifies devkitc-r2. It changes the shared connection entry point, covering both initial connection and later retries. The discovery class filter and bond storage are unchanged. D750 auto-reconnect is still unverified, and D74/D75 regression tests are required.
+
+Use the bench sequence in README.md. Do not infer a successful reconnect from a successful initial bond. The historical preparation notes below describe devkitc-r1.
+
+## devkitc-r1 history
 
 Target: Espressif ESP32-DevKitC-32E, ESP32-WROOM-32E, 4 MB flash, internal PCB antenna. Not for ESP32-S3/C3 or the retail B.B. Link.
 

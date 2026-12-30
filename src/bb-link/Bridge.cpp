@@ -27,7 +27,9 @@ extern Adapter adapter;
 void connectToBluetooth(void *address)
 {
   Log.traceln("BTC: connecting to Bluetooth Classic interface");
-  adapter.bridge.btSerial.connect((uint8_t *)address, 0, ESP_SPP_SEC_NONE, ESP_SPP_ROLE_MASTER);
+  // Initiate authenticated, encrypted pairing, as in Island Magic v0.7.9.
+  // D74/D75 request pairing themselves; D750 requires the adapter to request it.
+  adapter.bridge.btSerial.connect((uint8_t *)address, 0, ESP_SPP_SEC_ENCRYPT | ESP_SPP_SEC_AUTHENTICATE, ESP_SPP_ROLE_MASTER);
   vTaskDelete(NULL);
 }
 
